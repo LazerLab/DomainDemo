@@ -1,0 +1,23 @@
+Data license
+
+The derived metrics in data/derived_metrics/ are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You may share and adapt these files for any purpose, including commercial
+use, as long as you give appropriate credit. To give credit, cite:
+
+  Kai-Cheng Yang, Pranav Goel, Alexi Quintana-Mathé, Luke Horgan,
+  Stefan D. McCabe, Nir Grinberg, Kenneth Joseph, and David Lazer.
+  DomainDemo: a dataset of domain-sharing activities among different
+  demographic groups on Twitter. Scientific Data 12, 1251 (2025).
+  https://doi.org/10.1038/s41597-025-05604-6
+
+Exclusions
+
+- data/existing_labels/ contains labels collected from third-party
+  datasets. These files are not covered by this license. Each source keeps
+  its own terms; see data/existing_labels/README.md for the sources.
+- DomainDemo-multivariate and DomainDemo-univariate are not in this
+  repository. They are available on Zenodo only under a data use agreement,
+  and this license does not apply to them.

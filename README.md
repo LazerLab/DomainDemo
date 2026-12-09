@@ -27,6 +27,13 @@ For details, please refer to the [derived metrics](/data/derived_metrics) folder
 We also provide an interactive app to allow everyone to explore the data.
 The app is hosted on [domaindemoexplorer.streamlit.app](https://domaindemoexplorer.streamlit.app/).
 
+# License
+
+- **Code** (everything outside `/data`): [MIT License](LICENSE).
+- **Derived metrics** (`/data/derived_metrics`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may reuse them for any purpose, including commercial use, if you cite the paper below. See [data/LICENSE](data/LICENSE).
+- **Existing labels** (`/data/existing_labels`): collected from third-party sources and not covered by our licenses. Each source keeps its own terms.
+- **`DomainDemo-multivariate` and `DomainDemo-univariate`**: available on Zenodo only under a data use agreement.
+
 # Citation
 
 If you use this dataset in your research, please cite the following paper:
